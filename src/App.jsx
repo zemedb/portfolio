@@ -31,7 +31,7 @@ import {
 } from './data/initialData.js';
 
 // Image paths generated
-import profileAvatarImg from './assets/images/zemed_profile_avatar_1786182898412.jpg';
+import profileAvatarImg from './assets/images/profile.jpg';
 import merkatoHeroImg from './assets/images/merkato_store_hero_1786182910669.jpg';
 
 export default function App() {
